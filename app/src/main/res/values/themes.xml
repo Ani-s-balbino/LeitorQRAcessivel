@@ -11,8 +11,8 @@
         <item name="colorOnSurface">@color/texto</item>
         <item name="colorSurfaceVariant">@color/rosa_container</item>
         <item name="colorOnSurfaceVariant">@color/texto_secundario</item>
-        <item name="colorTertiary">@color/dourado_container</item>
-        <item name="colorOnTertiary">@color/sobre_dourado_container</item>
+        <item name="colorTertiary">@color/dourado</item>
+        <item name="colorOnTertiary">@color/sobre_dourado</item>
         <item name="colorTertiaryContainer">@color/dourado_container</item>
         <item name="colorOnTertiaryContainer">@color/sobre_dourado_container</item>
         <item name="colorOutline">@color/contorno</item>
